@@ -24,5 +24,10 @@
 ---
 ## 📫 ช่องทางการติดต่อ
 
-- **Email:** [68219010032@kbtc.ac.th]
-- **Phone:** [091-889-2470]
+- **Email:** 68219010032@kbtc.ac.th
+- **Phone:** 091-889-2470
+
+---
+## ข้อมูลพอต์ฟอริโอ้
+
+<img align="right" src="images/portfolio1.jpg" width="220">
