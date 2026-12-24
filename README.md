@@ -31,7 +31,7 @@
 ## ข้อมูลพอต์ฟอริโอ้
 
 <img align="right" src="imaged/ports1.jpg" width="220">
-<img align="right" src="imaged/ports2.jpg" width="220">
+<img align="right" src="imaged/port2.jpg" width="220">
 <img align="right" src="imaged/ports3.jpg" width="220">
 <img align="right" src="imaged/ports4.jpg" width="220">
 <img align="right" src="imaged/ports5.jpg" width="220">
