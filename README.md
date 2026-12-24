@@ -30,4 +30,4 @@
 ---
 ## ข้อมูลพอต์ฟอริโอ้
 
-<img align="right" src="images/portfolio1.jpg" width="220">
+<img align="right" src="images/port11.jpg" width="220">
