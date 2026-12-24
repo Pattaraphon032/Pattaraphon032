@@ -35,18 +35,9 @@
   <img src="https://skillicons.dev/icons?i=html,css,php,mysql,git,github,vscode" alt="Technology Skills">
 </p>
 
-| เทคโนโลยี | ความสามารถ |
-|---|---|
-| HTML | สร้างโครงสร้างเว็บไซต์ |
-| CSS | ตกแต่งและออกแบบเว็บไซต์ |
-| PHP | พัฒนาเว็บไซต์ |
-| MySQL | จัดการฐานข้อมูล |
-| SQL | จัดการข้อมูลในฐานข้อมูล |
-| Git / GitHub | จัดเก็บและจัดการโค้ด |
-| VS Code | เขียนและแก้ไขโปรแกรม |
-
 ---
-## ข้อมูลพอต์ฟอริโอ้
+
+## Portfolio
 <img align="right" src="imaged/ports3.jpg" width="220">
 <img align="right" src="imaged/ports4.jpg" width="220">
 <img align="right" src="imaged/ports5.jpg" width="220">
