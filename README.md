@@ -32,7 +32,7 @@
 ## 🛠️ การใช้งาน Web & Software Development Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,php,mysql,git,github,vscode" alt="Technology Skills">
+  <img src="https://skillicons.dev/icons?i=vscode,html,git,github,css,php,mysql" alt="Technology Skills">
 </p>
 
 ---
