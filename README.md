@@ -30,4 +30,14 @@
 ---
 ## ข้อมูลพอต์ฟอริโอ้
 
+<img align="right" src="images/port1.pdf" width="220">
+<img align="right" src="images/port2.pdf" width="220">
+<img align="right" src="images/port3.pdf" width="220">
+<img align="right" src="images/port4.pdf" width="220">
+<img align="right" src="images/port5.pdf" width="220">
+<img align="right" src="images/port6.pdf" width="220">
+<img align="right" src="images/port7.pdf" width="220">
+<img align="right" src="images/port8.pdf" width="220">
+<img align="right" src="images/port9.pdf" width="220">
+<img align="right" src="images/port10.jpg" width="220">
 <img align="right" src="images/port11.jpg" width="220">
