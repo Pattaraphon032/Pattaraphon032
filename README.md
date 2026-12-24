@@ -38,6 +38,6 @@
 <img align="right" src="imaged/ports6.jpg" width="220">
 <img align="right" src="imaged/ports7.jpg" width="220">
 <img align="right" src="imaged/ports8.jpg" width="220">
-<img align="right" src="images/ports9.jpg" width="220">
+<img align="right" src="imaged/ports9.jpg" width="220">
 <img align="right" src="images/port10.jpg" width="220">
 <img align="right" src="images/port11.jpg" width="220">
