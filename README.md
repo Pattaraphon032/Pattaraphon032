@@ -30,14 +30,14 @@
 ---
 ## ข้อมูลพอต์ฟอริโอ้
 
-<img align="right" src="images/port1.pdf" width="220">
-<img align="right" src="images/port2.pdf" width="220">
-<img align="right" src="images/port3.pdf" width="220">
-<img align="right" src="images/port4.pdf" width="220">
-<img align="right" src="images/port5.pdf" width="220">
-<img align="right" src="images/port6.pdf" width="220">
-<img align="right" src="images/port7.pdf" width="220">
-<img align="right" src="images/port8.pdf" width="220">
-<img align="right" src="images/port9.pdf" width="220">
+<img align="right" src="imaged/ports1.jpg" width="220">
+<img align="right" src="imaged/ports2.jpg" width="220">
+<img align="right" src="imaged/ports3.jpg" width="220">
+<img align="right" src="imaged/ports4.jpg" width="220">
+<img align="right" src="imaged/ports5.jpg" width="220">
+<img align="right" src="imaged/ports6.jpg" width="220">
+<img align="right" src="imaged/ports7.jpg" width="220">
+<img align="right" src="imaged/ports8.jpg" width="220">
+<img align="right" src="images/ports9.jpg" width="220">
 <img align="right" src="images/port10.jpg" width="220">
 <img align="right" src="images/port11.jpg" width="220">
